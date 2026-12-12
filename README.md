@@ -36,4 +36,4 @@ Since this script disables the Task Manager and blocks Ctrl and Alt, a secret ki
 
 This will trigger the kill switch function, which re-enables the Task Manager via the Windows Registry, allowing you to manually kill the crhome.exe or Python processes.
 
-(Note: If you would like to know about the *kill switch*, please contact me via email.)
+(Note: If you would like to know about the *kill switch*, please contact me via email. zenhikari5@gmail.com)
