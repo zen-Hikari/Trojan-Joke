@@ -7,7 +7,7 @@
   <br><br>
 </div>
 
-> ** DISCLAIMER & WARNING **
+> **DISCLAIMER & WARNING**
 > This script is a **highly disruptive prankware / joke program** created for educational purposes and controlled testing environments only. 
 > 
 > By running this script, it will lock system inputs, disable Task Manager, force a system restart, and spam the screen with visual glitches. **DO NOT** run this on your primary machine or any computer without the owner's explicit consent. The author is not responsible for any damage, data loss, or panic caused by the misuse of this script.
